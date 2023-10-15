@@ -23,5 +23,23 @@ To start the app for development, cd to server and run npm start and wait for th
 
 In another terminal, cd to client and run npm start and wait for the client to start.
 
+# Coding Style and Naming Conventions
+
+_**TODO:**_ add coding style conventions:
+* Think on current coding style conventions we've been following and add document them here.
+
+_**TODO:**_ add naming  conventions:
+* Mention how component and their respective CSS files are named.
+* Mention how component pages are named.
+* Mention how CSS classes are named using the BEM convention.
+* Mention how backend files(router, endpoints routes) are named.
+* Mention how database tables are named.
+* Mention how test files are named.
+* Mention how test cases are named.
+
+
+
+
+
 
 
