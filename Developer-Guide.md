@@ -39,7 +39,7 @@ _**TODO:**_ add coding style conventions:
 * We name CSS classes using the BEM naming convention in the following manner:
   * `Componenent__inner-element`: So that for the `Post.css` the rule styling the _close button_ would be written as `Post__close-button`.
 
-## Back-end naming conventions:
+## Back-end:
 
 ### Database:
 * We name our database tables with singular and uppercase names: `User`, `Post`, `Event`, `Friendship`, etc.
@@ -56,7 +56,7 @@ _**TODO:**_ add coding style conventions:
 * We name endpoints `/api/[modelName]/[:id] (in case id required)` so for Event models CRUD actions endpoints `/api/event/:id` would be used.
 
 
-## End-to-end Tests naming conventions:
+## End-to-end Tests:
 * We name test files `<[(functionality|component)to test][?-api].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js` but a test for Post API endpoints would be `post-api.cy.js`.
 
 * Test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
