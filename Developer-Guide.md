@@ -41,16 +41,18 @@ _**TODO:**_ add naming  conventions:
 * Mention how database tables are named.
 * We name our database tables with singular and uppercase names: `User`, `Post`, `Event`, `Friendship`, etc.
 * We name our database table fields camelcased: `date`, `title`, `locationName`, `imageUrl`, etc.
-* 
-* 
-* Mention how backend files(router, endpoints routes) are named.
-* 
+* We name our routers `<[CRUD action of the router][modelName]Router>` when importing them on server/app.js. 
+  A router to add a new user post would be named  `createPostRouter`. 
+* The exception is with _Read_ actions instead of calling a router say `readPostRouter` to get all user's posts, it would be named `getPostRouter` so use get instead.
+* We create folders for different routes and give them model names: `/users`, `/posts`, `/events`, etc.
+* We names files `<[CRUD action of the router][modelName]>.js` so `getPost.js` or `createPost.js` or `updatePost.js` or `deletePost.js`.
+* We name endpoints `/api/[modelName]/:id(if required)` so for Event models CRUD actions endpoints `/api/event/:id(if required)` would be used.
 
 
 ## Testing naming conventions:
-* Mention how test files are named.
-* Mention how test cases are named.
+* We name test files `<[(functionality|component)to test][?-api].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js` but a test for Post API endpoints would be `post-api.cy.js`.
 
+* Test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
 
 
 
