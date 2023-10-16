@@ -29,11 +29,11 @@ _**TODO:**_ add coding style conventions:
 * Think on current coding style conventions we've been following and add document them here.
 
 ## Front-end naming conventions:
-* Components that are intended to be used as reusable component should be named as `<[Custom]ComponentName>` so a  reusable Alert component should be named `CustomAlert`.
+* Components that are intended to be used as reusable components should be named as `<Custom[ComponentName]>` so a  reusable Alert component should be named `CustomAlert`.
 * We name component files the same as the components they represent with an `.jsx` extension so `CustomAlert.jsx`.
 * We name CSS files the same as the component they belong to so the CSS file for the `Post.jsx` component would be `Post.css`.
 * We name CSS classes using the BEM naming convention in the following manner:
-  * `Componenent__inner-element`: So that for the `Post.css` the rule styling the close button would be written as `Post__close-button`.
+  * `Componenent__inner-element`: So that for the `Post.css` the rule styling the _close button_ would be written as `Post__close-button`.
 
 ## Back-end naming conventions:
 * Mention how database tables are named.
@@ -43,7 +43,7 @@ _**TODO:**_ add coding style conventions:
   A router to add a new user post would be named  `createPostRouter`. 
 * The exception is with _Read_ actions instead of calling a router say `readPostRouter` to get all user's posts, it would be named `getPostRouter` so use get instead.
 * We create folders for different routes and give them model names: `/users`, `/posts`, `/events`, etc.
-* We names files `<[CRUD action of the router][modelName]>.js` so `getPost.js` or `createPost.js` or `updatePost.js` or `deletePost.js`.
+* We names router files `<[CRUD action of the router][modelName]>.js` so `getPost.js` or `createPost.js` or `updatePost.js` or `deletePost.js`.
 * We name endpoints `/api/[modelName]/:id(if required)` so for Event models CRUD actions endpoints `/api/event/:id(if required)` would be used.
 
 
