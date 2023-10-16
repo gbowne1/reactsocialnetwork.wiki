@@ -44,7 +44,7 @@ _**TODO:**_ add coding style conventions:
 * The exception is with _Read_ actions instead of calling a router say `readPostRouter` to get all user's posts, it would be named `getPostRouter` so use get instead.
 * We create folders for different routes and give them model names: `/users`, `/posts`, `/events`, etc.
 * We names router files `<[CRUD action of the router][modelName]>.js` so `getPost.js` or `createPost.js` or `updatePost.js` or `deletePost.js`.
-* We name endpoints `/api/[modelName]/:id(if required)` so for Event models CRUD actions endpoints `/api/event/:id(if required)` would be used.
+* We name endpoints `/api/[modelName]/[:id] (in case id required)` so for Event models CRUD actions endpoints `/api/event/:id` would be used.
 
 
 ## End-to-end Tests naming conventions:
