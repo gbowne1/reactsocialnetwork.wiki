@@ -4,14 +4,19 @@ We are editor and IDE agnostic in this project.  You can use whatever editor or 
 
 ## Our stack is:
 
-* SQLite 3
-* Express 4
+Front-end:
 * REACT 18.2
-* NodeJS latest LTS
 * MUI v5 (UI Library)
 
-We use Jest, Cypress and REACT testing library for all unit, integration and e2e tests.
-Most tests are Cypress end-to-end tests though.
+Back-end:
+* NodeJS latest LTS
+* Express 4
+* SQLite 3
+
+Tests:
+* Cypress
+* Jest
+* RTL
 
 This app was bootstrapped with Create React App.
 
