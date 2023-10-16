@@ -22,13 +22,6 @@ This app was bootstrapped with Create React App.
 
 It is not hosted anywhere yet.
 
-## Running the app:
-To start the app for development:
-* cd to `/client` and run `npm start` and wait for the front-end server to start.
-* In another terminal cd to `/server` and run `npm start` and wait for the back-end server to start.
-
-Once both server have started you can check the app at http://localhost:3000/
-
 # Coding Style and Naming Conventions
 
 _**TODO:**_ add coding style conventions:
