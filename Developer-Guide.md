@@ -49,7 +49,7 @@ _**TODO:**_ add naming  conventions:
 * We name endpoints `/api/[modelName]/:id(if required)` so for Event models CRUD actions endpoints `/api/event/:id(if required)` would be used.
 
 
-## Testing naming conventions:
+## End-to-end Tests naming conventions:
 * We name test files `<[(functionality|component)to test][?-api].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js` but a test for Post API endpoints would be `post-api.cy.js`.
 
 * Test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
