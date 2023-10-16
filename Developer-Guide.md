@@ -4,16 +4,16 @@ We are editor and IDE agnostic in this project.  You can use whatever editor or 
 
 ## Our stack is:
 
-Front-end:
+### Front-end:
 * REACT 18.2
 * MUI v5 (UI Library)
 
-Back-end:
+### Back-end:
 * NodeJS latest LTS
 * Express 4
 * SQLite 3
 
-Tests:
+### Tests:
 * Cypress
 * Jest
 * RTL
