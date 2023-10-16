@@ -28,8 +28,6 @@ In another terminal, cd to client and run npm start and wait for the client to s
 _**TODO:**_ add coding style conventions:
 * Think on current coding style conventions we've been following and add document them here.
 
-_**TODO:**_ add naming  conventions:
-
 ## Front-end naming conventions:
 * Components that are intended to be used as reusable component should be named as `<[Custom]ComponentName>` so a  reusable Alert component should be named `CustomAlert`.
 * We name component files the same as the components they represent with an `.jsx` extension so `CustomAlert.jsx`.
