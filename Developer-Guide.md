@@ -26,24 +26,33 @@ In another terminal, cd to client and run npm start and wait for the client to s
 # Coding Style and Naming Conventions
 
 _**TODO:**_ add coding style conventions:
-* Think on current coding style conventions we've been following and add document them here.
+* Think on current coding style conventions we've been following and add them here.
 
-## Front-end naming conventions:
+## Front-end:
+
+### Components:
 * Components that are intended to be used as reusable components should be named as `<Custom[ComponentName]>` so a  reusable Alert component should be named `CustomAlert`.
 * We name component files the same as the components they represent with an `.jsx` extension so `CustomAlert.jsx`.
+
+### CSS:
 * We name CSS files the same as the component they belong to so the CSS file for the `Post.jsx` component would be `Post.css`.
 * We name CSS classes using the BEM naming convention in the following manner:
   * `Componenent__inner-element`: So that for the `Post.css` the rule styling the _close button_ would be written as `Post__close-button`.
 
 ## Back-end naming conventions:
-* Mention how database tables are named.
+
+### Database:
 * We name our database tables with singular and uppercase names: `User`, `Post`, `Event`, `Friendship`, etc.
 * We name our database table fields camelcased: `date`, `title`, `locationName`, `imageUrl`, etc.
+
+### Routers:
 * We name our routers `<[CRUD action of the router][modelName]Router>` when importing them on server/app.js. 
   A router to add a new user post would be named  `createPostRouter`. 
 * The exception is with _Read_ actions instead of calling a router say `readPostRouter` to get all user's posts, it would be named `getPostRouter` so use get instead.
 * We create folders for different routes and give them model names: `/users`, `/posts`, `/events`, etc.
 * We names router files `<[CRUD action of the router][modelName]>.js` so `getPost.js` or `createPost.js` or `updatePost.js` or `deletePost.js`.
+
+### Endpoints:
 * We name endpoints `/api/[modelName]/[:id] (in case id required)` so for Event models CRUD actions endpoints `/api/event/:id` would be used.
 
 
