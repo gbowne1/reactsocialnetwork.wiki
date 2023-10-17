@@ -16,8 +16,7 @@ This is not hosted anywhere yet and the backend of this project is currently und
 If you would like something to work on, there are plenty of TODO's here https://github.com/gbowne1/reactsocialnetwork/blob/main/docs/TODO.md we are particularly needing help with core features. If you have ideas for features, use the discussion tab to submit an idea for a feature.
 
 
-# Contributing to React Social Network development
-
+# How to contribute
 We welcome Pull Requests (PR's) as well as having people working on fixing it's current issues. If you are coming to this project new.
 If you notice an issue with this app, please feel free to open an issue.
 
