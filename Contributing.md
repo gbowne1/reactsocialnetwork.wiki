@@ -23,8 +23,6 @@ If you are unsure of the style and design, there is an issue here: <https://gith
 
 Some tasks may not be beginner friendly even if tagged `good first issue`.. so try and judge the task accordingly. If you are a beginner, there are smaller tasks a beginner can work on such as style issues.
 
-You should already be familiar with React 17 and or 18, JavaScript ES5/ES6/ES7.
-
 ## Style
 
 I have not created an official style guide yet. If anyone would like to create a style guide for us. Create a Discussion.
