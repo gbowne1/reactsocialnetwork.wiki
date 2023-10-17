@@ -11,8 +11,6 @@ If you would like to contribute to this repository, please read our [How to cont
 
 You should already be familiar with React 17 and or 18, JavaScript ES5/ES6/ES7 and JSX. If you are not there are plenty of resources available, such as this video: https://www.youtube.com/watch?v=cd3P3yXyx30
 
-This is not hosted anywhere yet and the backend of this project is currently under construction.
-
 If you would like something to work on, there are plenty of TODO's here https://github.com/gbowne1/reactsocialnetwork/blob/main/docs/TODO.md we are particularly needing help with core features. If you have ideas for features, use the discussion tab to submit an idea for a feature.
 
 
