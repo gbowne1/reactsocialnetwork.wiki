@@ -30,10 +30,13 @@ I have not created an official style guide yet. If anyone would like to create a
 The layout is a 3 column layout, starting with desktop view with a 200-250px left panel, 1400-1500px center panel and a 200-250px right panel, similar to Facebook's desktop view when looking at the root '/'.
 
 ## Development
+If you are not sure what to work on, review the list of [issues](https://github.com/gbowne1/reactsocialnetwork/issues).
 
-If you are not sure what to work on, review the issues list. There are also TODO's listed in the included TODO.md file.
+### Coding Style and Naming Conventions
+Check out our [coding style & naming conventions](https://github.com/gbowne1/reactsocialnetwork/wiki/Developer-Guide#coding-style-and-naming-conventions) page for styles and conventions to guide you when coding.
 
-**Note:** In case you need to build an UI you can use one of our [reusable-components](REUSABLE_COMPONENTS.md) (located under [src/components](../src/components) ), in order
+### Reusable Components
+In case you need to build an UI you can use one of our [reusable-components](REUSABLE_COMPONENTS.md) (located under [src/components](../src/components) ), in order
 to not have to reivent the wheel.
 
 ### PR's
