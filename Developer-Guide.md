@@ -36,7 +36,7 @@ _**TODO:**_ add coding style conventions:
 ### CSS:
 * We name CSS files the same as the component they belong to so the CSS file for the `Post.jsx` component would be `Post.css`.
 * We name CSS classes using the BEM naming convention in the following manner:
-  * `Componenent__inner-element`: So that for the `Post.css` the rule styling the _close button_ would be written as `Post__close-button`.
+  * `.Componenent__inner-element`: So that for the `Post.css` the rule styling the _close button_ would be written as `.Post__close-button`.
 
 ## Back-end:
 
