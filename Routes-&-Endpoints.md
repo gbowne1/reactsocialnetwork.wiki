@@ -13,3 +13,15 @@ The following are the current routes found in App.js and the components they ren
 * `/feedback` -> Feedback component - Accessible via UI.
 * `/help` -> HelpCenter component - Accessible via UI.
 * `/admin` -> AdminDashboard component - Accessible via UI.
+
+Screenshots:
+* Timeline:
+![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/a6cb42c8-ae3e-4eac-bf42-21cbc661da76)
+* Dashboard :
+* Settings :
+* UserProfile :
+* Friends :
+* Events :
+
+* Events :
+* Events :
