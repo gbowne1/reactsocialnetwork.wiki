@@ -72,12 +72,12 @@ The following are the current routes found in app.js on the back-end:
   * `GET /api/users/delete-test-users`-> Delete all test users.
 
 * Friends routes:
-  * `GET /api/users/:userId/friends` -> Get all friends from a user - (NOT WORKING YET).
-  * `GET /friend-requests/received/:userId`-> Get pending friend requests received by the user  - (NOT WORKING YET).
-  * `GET /friend-requests/sent/:userId`-> Get pending friend requests sent by the user  - (NOT WORKING YET).
-  * `POST /api/friend-requests/`-> Send a friend  request  - (NOT WORKING YET).
-  * `POST /api/friend-requests/accept/:requestId`-> Accept a friend  request  - (NOT WORKING YET).
-  * `POST /api/friend-requests/reject/:requestId`-> Reject a friend  request  - (NOT WORKING YET).
-  * `DELETE /friends/:friendshipId`-> Unfriend a  specific user.
+  * `GET /api/users/:userId/friends` -> Get all friends from a user - **NOT WORKING YET**.
+  * `GET /friend-requests/received/:userId`-> Get pending friend requests received by the user  - **NOT WORKING YET**.
+  * `GET /friend-requests/sent/:userId`-> Get pending friend requests sent by the user  - **NOT WORKING YET**.
+  * `POST /api/friend-requests/`-> Send a friend  request  - **NOT WORKING YET**.
+  * `POST /api/friend-requests/accept/:requestId`-> Accept a friend  request  - **NOT WORKING YET**.
+  * `POST /api/friend-requests/reject/:requestId`-> Reject a friend  request  - **NOT WORKING YET**.
+  * `DELETE /friends/:friendshipId`-> Unfriend a  specific user - **NOT WORKING YET**.
 
 
