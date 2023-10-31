@@ -5,8 +5,8 @@ The following are the current routes found in app.js on the back-end:
   * `/`: not really used by itself.
 
 * Authentication routes:
-  * `POST /api/login` -> ???.
-  * `POST /api/user`-> ???.
+  * `POST /api/login` -> Login user.
+  * `POST /api/user`-> Register new user.
 
 * Users routes:
   * `GET /api/users` -> Get all users.
