@@ -80,4 +80,9 @@ The following are the current routes found in app.js on the back-end:
   * `POST /api/friend-requests/reject/:requestId`-> Reject a friend  request  - **NOT WORKING YET**.
   * `DELETE /friends/:friendshipId`-> Unfriend a  specific user - **NOT WORKING YET**.
 
-
+* Posts routes:
+  * `GET /api/posts` -> Get all posts.
+  * `GET /api/post/:id`-> Get specific post.
+  * `PATCH /api/post/:id`-> Update specific post.
+  * `DELETE /api/post/:id`-> Delete specific post.
+  * `GET /api/posts/delete-test-posts`-> Delete all test posts.
