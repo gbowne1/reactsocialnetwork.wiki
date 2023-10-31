@@ -1,5 +1,5 @@
 # Routes and Endpoints
-
+## Front-end Routes
 The following are the current routes found in App.js and the components they render:
 * `/` -> Timeline component - Accessible after logging in.
 * `/dashboard` -> Dashboard component - **NOT accessible via UI**.
@@ -14,37 +14,48 @@ The following are the current routes found in App.js and the components they ren
 * `/help` -> HelpCenter component - Accessible via UI.
 * `/admin` -> AdminDashboard component - Accessible via UI.
 
-# Screenshots:
+## Screenshots:
+
+
 ### Timeline:
-![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/a6cb42c8-ae3e-4eac-bf42-21cbc661da76)
+<img src="https://github-production-user-asset-6210df.s3.amazonaws.com/4129325/279184072-a6cb42c8-ae3e-4eac-bf42-21cbc661da76.png" alt="Timeline component" width="600" height="auto" />
+
 
 ### Dashboard:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/c20d3da5-0d5e-4bff-a17e-5fda7ef05ce6)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### Settings:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/6268cdb8-848a-4604-a632-4602363e8ae4)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### UserProfile:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/1231ba93-c4b7-478e-827f-c9f4b7bafa30)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### Friends:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/0e7c9398-8b0a-4234-9541-4f4a71215b73)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### Events:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/7976a8b5-ec61-4e59-be83-0ac6fd129b2f)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### Profile:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/e72d011f-ec0c-4dd0-a83f-687dfda29d94)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### Post:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/2e2d565a-ba09-4d98-aa0b-6be9d9b4aa8b)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### Terms:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/8559ebf1-ab95-43d8-b7e8-20105d160320)
+<img src="" alt="Timeline component" width="600" height="auto" />
 
 ### Feedback:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/ba05aa2e-224f-459b-b1fe-ef9eb2a1416c)
-
+<img src="" alt="Timeline component" width="600" height="auto" />
 ### HelpCenter:
 ![image](https://github.com/gbowne1/reactsocialnetwork/assets/4129325/bbf557a1-1235-43a1-9274-720c368c5864)
 
