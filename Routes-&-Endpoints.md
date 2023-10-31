@@ -83,6 +83,7 @@ The following are the current routes found in app.js on the back-end:
 * Posts routes:
   * `GET /api/posts` -> Get all posts.
   * `GET /api/post/:id`-> Get specific post.
+  * `POST /api/post/`-> Create post.
   * `PATCH /api/post/:id`-> Update specific post.
   * `DELETE /api/post/:id`-> Delete specific post.
   * `GET /api/posts/delete-test-posts`-> Delete all test posts.
@@ -90,6 +91,7 @@ The following are the current routes found in app.js on the back-end:
 * Events routes:
   * `GET /api/events` -> Get all events.
   * `GET /api/event/:id`-> Get specific event.
+  * `POST /api/event/`-> Create event.
   * `PATCH /api/event/:id`-> Update specific event.
   * `DELETE /api/event/:id`-> Delete specific event.
   * `GET /api/events/delete-test-events`-> Delete all test events.
