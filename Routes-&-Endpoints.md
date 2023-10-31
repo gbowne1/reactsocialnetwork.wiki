@@ -53,3 +53,31 @@ The following are the current routes found in App.js and the components they ren
 
 ### AdminDashboard:
 <img src="https://github.com/gbowne1/reactsocialnetwork/assets/4129325/2dbc1c1a-a843-4a30-84cc-62676f8f82b8" alt="Timeline component" width="600" height="auto" />
+
+## Back-end Routes
+
+The following are the current routes found in app.js on the back-end:
+* Home route:
+  * `/`: not really used by itself.
+
+* Authentication routes:
+  * `POST /api/login` -> ???.
+  * `POST /api/user`-> ???.
+
+* Users routes:
+  * `GET /api/users` -> Get all users.
+  * `GET /api/user/:id`-> Get specific user.
+  * `PATCH /api/user/:id`-> Update specific user.
+  * `DELETE /api/user/:id`-> Delete specific user.
+  * `GET /api/users/delete-test-users`-> Delete all test users.
+
+* Friends routes:
+  * `GET /api/users/:userId/friends` -> Get all friends from a user - (NOT WORKING YET).
+  * `GET /friend-requests/received/:userId`-> Get pending friend requests received by the user  - (NOT WORKING YET).
+  * `GET /friend-requests/sent/:userId`-> Get pending friend requests sent by the user  - (NOT WORKING YET).
+  * `POST /api/friend-requests/`-> Send a friend  request  - (NOT WORKING YET).
+  * `POST /api/friend-requests/accept/:requestId`-> Accept a friend  request  - (NOT WORKING YET).
+  * `POST /api/friend-requests/reject/:requestId`-> Reject a friend  request  - (NOT WORKING YET).
+  * `DELETE /friends/:friendshipId`-> Unfriend a  specific user.
+
+
