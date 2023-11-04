@@ -5,19 +5,14 @@
 ### **Authentication Section:**
 
 #### 1. **Login User:** 
-* Test number 1
-* Test number 2
-* Test number 3
-* Test number 4
-* Test number 5
+* should login when entering hardcoded testuser credentials and stayed logged in after page reload
+* should NOT login when entering un-registered credentials
+* should display error labels when leaving required inputs empty or on validation errors
 
 [(tests code)](https://github.com/gbowne1/reactsocialnetwork/blob/main/e2e/cypress/e2e/ui/login.cy.js)
 
 #### 2. **Register User:** 
-* Test number 1
-* Test number 2
-* Test number 3
-* Test number 4
-* Test number 5
+* should register a new user when entering valid data, then login with those credentials and stayed logged in after page reload
+* should NOT register a new user when entering already existing credentials
 
 [(tests code)](https://github.com/gbowne1/reactsocialnetwork/blob/main/e2e/cypress/e2e/ui/login.cy.js)
