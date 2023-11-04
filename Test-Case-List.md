@@ -16,3 +16,10 @@
 * should NOT register a new user when entering already existing credentials
 
 [(tests code)](https://github.com/gbowne1/reactsocialnetwork/blob/main/e2e/cypress/e2e/ui/login.cy.js)
+
+### **Cookie Modal Section:**
+
+#### 1. **Cookie Modal:** 
+* should display cookie modal, close it when clicking 'Accept Necessary' and not display again after page reload
+* should display cookie modal, close it when clicking 'Accept All' and not display again after page reload
+* should display cookie modal, close it when clicking on the X button and display it after page reload
