@@ -23,3 +23,8 @@
 * should display cookie modal, close it when clicking 'Accept Necessary' and not display again after page reload
 * should display cookie modal, close it when clicking 'Accept All' and not display again after page reload
 * should display cookie modal, close it when clicking on the X button and display it after page reload
+
+### **Top Navigation Section:**
+
+#### 1. **Top Navigation:** 
+* should display all elements and pages when clicking through navbar
