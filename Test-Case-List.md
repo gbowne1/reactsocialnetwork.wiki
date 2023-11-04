@@ -28,3 +28,10 @@
 
 #### 1. **Top Navigation:** 
 * should display all elements and pages when clicking through navbar
+
+### **Posts Section:**
+
+#### 1. **Posts:** 
+* should display posts, post elements and texts
+* should remove post when clicking on the post's close button
+* should create a post when submitting post form
