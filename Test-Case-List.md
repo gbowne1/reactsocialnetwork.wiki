@@ -31,15 +31,19 @@
 
 ### **Posts Section:**
 
-#### 1. **Posts:** 
+#### 1. **Add Post:** 
 * should display posts, post elements and texts
-* should remove post when clicking on the post's close button
 * should create a post when submitting post form
+
+#### 2. **Delete Post:** 
+* should remove post when clicking on the post's close button
 
 ### **Events Section:**
 
-#### 1. **Events:** 
+#### 1. **Add Event:** 
 * should create a new event when submitting valid data
-* should filter events by 'Going', 'Interested' and 'Not Going' when using the event filter* should create a post when submitting post form
-* should delete events when clicking event's delete button
+* should filter events by 'Going', 'Interested' and 'Not Going' when using the event filter
 * should display error labels when leaving required inputs empty or on validation errors
+
+#### 1. **Delete Event:** 
+* should delete events when clicking event's delete button
