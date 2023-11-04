@@ -42,8 +42,10 @@
 
 #### 1. **Add Event:** 
 * should create a new event when submitting valid data
-* should filter events by 'Going', 'Interested' and 'Not Going' when using the event filter
 * should display error labels when leaving required inputs empty or on validation errors
 
-#### 1. **Delete Event:** 
+#### 2. **Delete Event:** 
 * should delete events when clicking event's delete button
+
+#### 3. **Filter Event:**
+* should filter events by 'Going', 'Interested' and 'Not Going' when using the event filter
