@@ -115,8 +115,6 @@
 * Verify a specific user's friend request received can be retrieved
 * Verify a specific user's friend request sent can be retrieved
 
-#### Update Friend:
-* Verify a specific friend's data can be updated
 
 #### Delete Event:
-* Verify a specific friend's data can be deleted
+* Verify a specific friend request can be deleted
