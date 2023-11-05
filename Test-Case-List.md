@@ -13,8 +13,9 @@
 [(tests code)](https://github.com/gbowne1/reactsocialnetwork/blob/main/e2e/cypress/e2e/ui/login.cy.js)
 
 #### 2. **Register User:** 
-* should register a new user when entering valid data, then login with those credentials and stayed logged in after page reload
-* should NOT register a new user when entering already existing credentials
+* Verify a new user can be registered when entering valid data and user is logged in
+* Verify a registered user stays logged in after page reload
+* Verify a new user cannot be registered when entering already existing credentials
 
 [(tests code)](https://github.com/gbowne1/reactsocialnetwork/blob/main/e2e/cypress/e2e/ui/login.cy.js)
 
