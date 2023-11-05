@@ -29,7 +29,7 @@
 ### **Top Navigation Section:**
 
 #### 1. **Top Navigation:** 
-* should display all elements and pages when clicking through navbar
+* Verify all elements are present in the navbar and clicking on them navigates to the correct pages
 
 ### **Posts Section:**
 
