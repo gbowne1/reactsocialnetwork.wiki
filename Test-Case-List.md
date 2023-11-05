@@ -90,21 +90,14 @@
 
 ### **Event Section:**
 #### Create Event:
-* 
-* 
-* 
+* Verify a event is created with valid data
 
 #### Read Event:
-* 
-* 
-* 
+* Verify all existing events can be retrieved
+* Verify a specific event can be retrieved
 
 #### Update Event:
-* 
-* 
-* 
+* Verify a specific event's data can be updated
 
 #### Delete Event:
-* 
-* 
-* 
+* Verify a specific event's data can be deleted
