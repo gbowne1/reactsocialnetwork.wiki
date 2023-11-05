@@ -5,9 +5,10 @@
 ### **Authentication Section:**
 
 #### 1. **Login User:** 
-* should login when entering hardcoded testuser credentials and stayed logged in after page reload
-* should NOT login when entering un-registered credentials
-* should display error labels when leaving required inputs empty or on validation errors
+* Verify user can login with hardcoded testuser credentials
+* Verify user stays logged in after page reload
+* Verify cannot login with invalid credentials
+* Verify input error labels and validation error messages are displayed
 
 [(tests code)](https://github.com/gbowne1/reactsocialnetwork/blob/main/e2e/cypress/e2e/ui/login.cy.js)
 
