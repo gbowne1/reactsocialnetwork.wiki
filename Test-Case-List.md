@@ -64,7 +64,7 @@
 * Verify a user is registered with valid data
 * Verify a user is not registered with existing data
 
-#### Retrieve User:
+#### Read User:
 * Verify all existing users can be retrieved
 * Verify a specific user can be retrieved
 
