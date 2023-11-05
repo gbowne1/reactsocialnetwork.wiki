@@ -101,3 +101,19 @@
 
 #### Delete Event:
 * Verify a specific event's data can be deleted
+
+====
+
+### **Friend Section:**
+#### Create Friend:
+* Verify a friend is created with valid data
+
+#### Read Friend:
+* Verify all existing friend can be retrieved
+* Verify a specific friend can be retrieved
+
+#### Update Friend:
+* Verify a specific friend's data can be updated
+
+#### Delete Event:
+* Verify a specific friend's data can be deleted
