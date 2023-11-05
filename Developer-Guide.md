@@ -65,7 +65,7 @@ _**TODO:**_ add coding style conventions:
   * `"Verify a post is created when submitting post form"` or 
   * `"Verify a post is removed when clicking on the post's close button"`
 
-...are all valid names.
+  ...are all valid names.
 
 
 
