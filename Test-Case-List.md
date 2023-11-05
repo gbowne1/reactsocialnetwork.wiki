@@ -22,9 +22,9 @@
 ### **Cookie Modal Section:**
 
 #### 1. **Cookie Modal:** 
-* should display cookie modal, close it when clicking 'Accept Necessary' and not display again after page reload
-* should display cookie modal, close it when clicking 'Accept All' and not display again after page reload
-* should display cookie modal, close it when clicking on the X button and display it after page reload
+* Verify cookie modal is closed when clicking 'Accept Necessary' and not displayed again after page reload
+* Verify cookie modal is closed when clicking 'Accept All' and not display again after page reload
+* Verify cookie modal is closed when clicking on the X button and display it after page reload
 
 ### **Top Navigation Section:**
 
