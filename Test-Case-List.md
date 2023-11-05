@@ -1,5 +1,6 @@
 # Test Case List
 ✅ = Automated Test Case implemented
+
 ## **Functional Testing:**
 
 ### **Authentication Section:**
@@ -51,3 +52,11 @@
 
 #### 3. **Filter Event:**
 * Verify events are filtered by 'Going', 'Interested' and 'Not Going' when using the event filter
+
+## **API Testing:**
+
+### **Authentication Section:**
+
+### **Post Section:**
+
+### **Event Section:**
