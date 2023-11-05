@@ -43,8 +43,8 @@
 ### **Events Section:**
 
 #### 1. **Add Event:** 
-* should create a new event when submitting valid data
-* should display error labels when leaving required inputs empty or on validation errors
+* Verify an event is created when submitting valid data
+* Verify error labels are displayed when leaving required inputs empty or on validation errors
 
 #### 2. **Delete Event:** 
 * should delete events when clicking event's delete button
