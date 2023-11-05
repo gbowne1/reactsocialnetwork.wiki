@@ -75,5 +75,19 @@
 * Verify a specific user's data can be updated
 
 ### **Post Section:**
+#### Create Post:
+
+#### Read Post:
+
+#### Update Post:
+
+#### Delete Post:
 
 ### **Event Section:**
+#### Create Event:
+
+#### Read Event:
+
+#### Update Event:
+
+#### Delete Event:
