@@ -50,4 +50,4 @@
 * Verify an event is deleted when clicking on the event's delete button
 
 #### 3. **Filter Event:**
-* should filter events by 'Going', 'Interested' and 'Not Going' when using the event filter
+* Verify events are filtered by 'Going', 'Interested' and 'Not Going' when using the event filter
