@@ -72,22 +72,39 @@
 * Verify a specific user's data can be updated
 
 #### Delete User:
-* Verify a specific user's data can be updated
+* Verify a specific user's data can be deleted
 
 ### **Post Section:**
 #### Create Post:
+* Verify a post is created with valid data
 
 #### Read Post:
+* Verify all existing posts can be retrieved
+* Verify a specific post can be retrieved
 
 #### Update Post:
+* Verify a specific post's data can be updated
 
 #### Delete Post:
+* Verify a specific post's data can be deleted
 
 ### **Event Section:**
 #### Create Event:
+* 
+* 
+* 
 
 #### Read Event:
+* 
+* 
+* 
 
 #### Update Event:
+* 
+* 
+* 
 
 #### Delete Event:
+* 
+* 
+* 
