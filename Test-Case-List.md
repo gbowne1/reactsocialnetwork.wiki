@@ -102,8 +102,6 @@
 #### Delete Event:
 * Verify a specific event's data can be deleted
 
-====
-
 ### **Friend Section:**
 #### Create Friend:
 * Verify a friend request is created correctly
