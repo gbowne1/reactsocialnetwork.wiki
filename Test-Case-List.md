@@ -47,7 +47,7 @@
 * Verify error labels are displayed when leaving required inputs empty or on validation errors
 
 #### 2. **Delete Event:** 
-* should delete events when clicking event's delete button
+* Verify an event is deleted when clicking on the event's delete button
 
 #### 3. **Filter Event:**
 * should filter events by 'Going', 'Interested' and 'Not Going' when using the event filter
