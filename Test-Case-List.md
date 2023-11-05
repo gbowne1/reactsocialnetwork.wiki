@@ -56,6 +56,23 @@
 ## **API Testing:**
 
 ### **Authentication Section:**
+#### Login User:
+* Verify a user is logged in with valid data
+* Verify a user is not logged in with invalid data
+
+#### Register User:
+* Verify a user is registered with valid data
+* Verify a user is not registered with existing data
+
+#### Retrieve User:
+* Verify all existing users can be retrieved
+* Verify a specific user can be retrieved
+
+#### Update User:
+* Verify a specific user's data can be updated
+
+#### Delete User:
+* Verify a specific user's data can be updated
 
 ### **Post Section:**
 
