@@ -106,11 +106,14 @@
 
 ### **Friend Section:**
 #### Create Friend:
-* Verify a friend is created with valid data
+* Verify a friend request is created correctly
+* Verify a friend request is accepted correctly
+* Verify a friend request is rejected correctly
 
 #### Read Friend:
-* Verify all existing friend can be retrieved
-* Verify a specific friend can be retrieved
+* Verify all user's friends can be retrieved
+* Verify a specific user's friend request received can be retrieved
+* Verify a specific user's friend request sent can be retrieved
 
 #### Update Friend:
 * Verify a specific friend's data can be updated
