@@ -34,11 +34,11 @@
 ### **Posts Section:**
 
 #### 1. **Add Post:** 
-* should display posts, post elements and texts
-* should create a post when submitting post form
+* Verify posts, post elements and texts are displayed
+* Verify a post is created when submitting post form
 
 #### 2. **Delete Post:** 
-* should remove post when clicking on the post's close button
+* Verify a post is removed when clicking on the post's close button
 
 ### **Events Section:**
 
