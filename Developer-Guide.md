@@ -56,9 +56,16 @@ _**TODO:**_ add coding style conventions:
 
 
 ## End-to-end Tests:
-* We name test files `<[(functionality|component)to test][?-api].cy.js>` so a test for Login functionality test file would be `login.cy.js` and a test for Post functionality would be `post.cy.js` but a test for Post API endpoints would be `post-api.cy.js`.
+* We separate our test in 2 folders UI and API depending on the kind of test.
+* We name test files `<[(functionality|component)to test].cy.js>` so a test for Login User functionality test file would be `login-user.cy.js` and a test for Add Post functionality would be `add-post.cy.js` but a test for Create Post API endpoints would be `create-post.cy.js`.
 
-* Test cases are named using the `"should do X when input Y"` naming convention. So `"should login user when entering valid credentials"` for example.
+* Test cases are named using the `"Verify behavior occurs"` naming convention. So:
+  * `"Verify user stays logged in after page reload"` or 
+  * `"Verify user cannot login with invalid credentials"` or 
+  * `"Verify a post is created when submitting post form"` or 
+  * `"Verify a post is removed when clicking on the post's close button"`
+
+...are all valid names.
 
 
 
